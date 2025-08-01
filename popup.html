@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Keyword Scanner</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      padding: 16px;
+      background-color: #f9fafb;
+      width: 320px;
+      color: #111827;
+    }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    ul {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 12px;
+      list-style: none;
+      max-height: 160px;
+      overflow-y: auto;
+      margin: 0 0 16px 0;
+    }
+    li {
+      padding: 4px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    li:last-child {
+      border-bottom: none;
+    }
+    .section {
+      margin-top: 16px;
+    }
+    .label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    select, input[type="checkbox"] {
+      font-size: 0.9rem;
+    }
+    select {
+      margin-left: 8px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+    }
+    input[type="checkbox"] {
+      transform: scale(1.2);
+      margin-right: 8px;
+    }
+    .message {
+      font-style: italic;
+      color: #6b7280;
+      padding: 8px 12px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Keyword Results</h2>
+  <ul id="keyword-results">
+    <li class="message">Loading...</li>
+  </ul>
+
+  <div class="section label-row">
+    <label>
+      <input type="checkbox" id="auto-scan-toggle">
+      Enable Auto Scan
+    </label>
+    <select id="scan-mode-select" disabled>
+      <option value="older">Older</option>
+      <option value="newer">Newer</option>
+    </select>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
